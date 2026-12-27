@@ -27,7 +27,7 @@ The email badge is included locally as a high-resolution PNG.
 
 <p align="center">
   <br />
-  <em>““We’re here to put a dent in the universe. Otherwise, why else even be here?” (Steve Jobs, 1985)”</em>
+  <em>““We’re here to put a dent in the universe. Otherwise, why else even be here?””</em>
   <br />
-  <sub>— A. Einstein</sub>
+  <sub>— (Steve Jobs, 1985)</sub>
 </p>
