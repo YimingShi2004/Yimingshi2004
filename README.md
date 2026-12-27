@@ -27,7 +27,7 @@ The email badge is included locally as a high-resolution PNG.
 
 <p align="center">
   <br />
-  <em>“The most incomprehensible thing about nature is that it is comprehensible.”</em>
+  <em>““We’re here to put a dent in the universe. Otherwise, why else even be here?” (Steve Jobs, 1985)”</em>
   <br />
   <sub>— A. Einstein</sub>
 </p>
